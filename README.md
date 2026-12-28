@@ -1,6 +1,6 @@
 # Introduction
 
-This is a React JS library to simplify the form management with focus in optimization and customization.
+This is a React JS library to simplify the form management with a focus on optimization and customization.
 
 # Stack
 
